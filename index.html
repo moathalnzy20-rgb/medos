@@ -18,17 +18,17 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
 .day-badge{background:rgba(255,255,255,0.2);color:#fff;font-size:11px;padding:4px 10px;border-radius:20px}
 .motivate-btn{background:rgba(255,255,255,0.15);border:none;color:#fff;padding:6px 12px;border-radius:20px;font-size:12px;cursor:pointer}
 .bottom-nav{position:fixed;bottom:0;left:0;right:0;background:var(--card);border-top:1px solid var(--border);display:flex;z-index:100;padding-bottom:env(safe-area-inset-bottom)}
-.nav-btn{flex:1;padding:10px 4px;border:none;background:transparent;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:3px;color:var(--muted);font-size:10px;border-top:2px solid transparent}
+.nav-btn{flex:1;padding:8px 2px;border:none;background:transparent;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;color:var(--muted);font-size:9px;border-top:2px solid transparent}
 .nav-btn.active{color:var(--accent);border-top-color:var(--accent)}
 .content{padding:14px 14px calc(var(--nav-h) + 14px + env(safe-area-inset-bottom))}
 .section{display:none}.section.active{display:block}
 .card{background:var(--card);border-radius:14px;padding:14px;margin-bottom:12px;box-shadow:0 1px 3px rgba(0,0,0,0.06)}
-.card-title{font-size:13px;font-weight:600;color:var(--text);display:flex;align-items:center;gap:6px;margin-bottom:12px}
+.card-title{font-size:13px;font-weight:600;color:var(--text);margin-bottom:12px}
 .metrics{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:14px}
 .metric{background:var(--card);border-radius:12px;padding:14px 12px;text-align:center;box-shadow:0 1px 3px rgba(0,0,0,0.06)}
 .metric .num{font-size:28px;font-weight:700;margin-bottom:2px}
 .metric .lbl{font-size:11px;color:var(--muted)}
-.motivate-bar{background:linear-gradient(135deg,#d4a017,#e67e22);border-radius:12px;padding:12px 14px;margin-bottom:14px;display:flex;gap:10px}
+.motivate-bar{background:linear-gradient(135deg,#d4a017,#e67e22);border-radius:12px;padding:12px 14px;margin-bottom:14px}
 .motivate-text{color:#fff;font-size:13px;line-height:1.6;font-weight:500}
 .bar-row{display:flex;align-items:center;gap:10px;margin-bottom:10px}
 .bar-label{font-size:12px;color:var(--muted);min-width:95px}
@@ -49,8 +49,6 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
 .heatmap{display:grid;grid-template-columns:repeat(13,1fr);gap:3px;margin-bottom:8px}
 .hm-cell{aspect-ratio:1;border-radius:3px}
 .hm-0{background:var(--bg)}.hm-1{background:#b5d4f4}.hm-2{background:#378add}.hm-3{background:#0c447c}
-.hm-legend{display:flex;align-items:center;gap:6px;font-size:10px;color:var(--muted)}
-.hm-swatch{width:10px;height:10px;border-radius:2px}
 .form-row{margin-bottom:12px}
 .form-row label{font-size:12px;color:var(--muted);display:block;margin-bottom:6px}
 .range-row{display:flex;align-items:center;gap:10px}
@@ -70,7 +68,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
 .goal-label{font-size:13px;color:var(--text)}.goal-val{font-size:12px;color:var(--muted)}
 .goal-badge{font-size:11px;padding:3px 10px;border-radius:20px;font-weight:600}
 .gb-ok{background:#eaf3de;color:#27500a}.gb-warn{background:#faeeda;color:#633806}.gb-no{background:#fcebeb;color:#501313}.gb-neu{background:var(--bg);color:var(--muted)}
-.accuracy-wrap{display:flex;align-items:center;gap:16px}
+.acc-wrap{display:flex;align-items:center;gap:16px}
 .acc-circle{position:relative}
 .acc-circle svg{transform:rotate(-90deg)}
 .acc-pct{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:700;color:var(--text)}
@@ -83,11 +81,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
 .eng-bar-bg{width:80px;height:6px;background:var(--bg);border-radius:3px;overflow:hidden}
 .eng-bar-f{height:100%;background:var(--gold);border-radius:3px;transition:width 0.5s}
 .eng-pct{font-size:12px;font-weight:600;min-width:30px;text-align:left;color:var(--text)}
-.eng-slider-row{display:flex;align-items:center;gap:8px;margin-bottom:6px}
-.eng-slider-row span{font-size:11px;color:var(--muted);min-width:60px}
-.eng-slider-row input{flex:1;accent-color:var(--gold)}
-.subj-tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;margin-bottom:12px;scrollbar-width:none}
-.subj-tabs::-webkit-scrollbar{display:none}
+.eng-sl{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.eng-sl span{font-size:11px;color:var(--muted);min-width:60px}
+.eng-sl input{flex:1;accent-color:var(--gold)}
+.stabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;margin-bottom:12px;scrollbar-width:none}
+.stabs::-webkit-scrollbar{display:none}
 .stab{padding:6px 14px;border:1px solid var(--border);border-radius:20px;background:var(--card);font-size:12px;cursor:pointer;white-space:nowrap;color:var(--muted);flex-shrink:0}
 .stab.active{background:var(--accent);color:#fff;border-color:var(--accent)}
 .topic-item{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--border);font-size:13px;color:var(--text)}
@@ -105,13 +103,6 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
 .mode-card.sel{border-color:var(--accent)}
 .mode-head{display:flex;align-items:center;gap:8px;margin-bottom:4px}
 .mode-icon{font-size:18px}.mode-title{font-size:13px;font-weight:600;color:var(--text)}.mode-desc{font-size:12px;color:var(--muted);line-height:1.5}
-.mcq-card{background:var(--card);border-radius:12px;padding:14px;margin-bottom:10px;box-shadow:0 1px 3px rgba(0,0,0,0.06)}
-.mcq-q{font-size:13px;font-weight:500;color:var(--text);margin-bottom:12px;line-height:1.6}
-.mcq-opt{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--border);border-radius:10px;margin-bottom:6px;cursor:pointer;font-size:13px;color:var(--text)}
-.mcq-opt.correct{background:#eaf3de;border-color:#27ae60;color:#27500a}
-.mcq-opt.wrong{background:#fcebeb;border-color:#e74c3c;color:#501313}
-.opt-letter{width:26px;height:26px;border-radius:50%;background:var(--bg);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;flex-shrink:0;color:var(--muted)}
-.mcq-explain{display:none;margin-top:10px;padding:10px 12px;background:#eaf3de;border-radius:10px;font-size:12px;color:#27500a;line-height:1.7}
 .tr-tabs{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
 .tr-tab{padding:7px 14px;border:1px solid var(--border);border-radius:20px;background:var(--card);font-size:12px;cursor:pointer;color:var(--muted)}
 .tr-tab.active{background:var(--accent);color:#fff;border-color:var(--accent)}
@@ -120,17 +111,61 @@ textarea{width:100%;border:1px solid var(--border);border-radius:12px;padding:12
 .term-card h4{font-size:13px;font-weight:600;color:var(--text);margin-bottom:5px}
 .term-card p{font-size:12px;color:var(--muted);line-height:1.7}
 .keyword{background:#e6f1fb;color:#0c447c;padding:1px 6px;border-radius:4px;font-size:11px;font-weight:700}
-.year-tabs{display:flex;gap:6px;margin-bottom:14px;flex-wrap:wrap}
+.ytabs{display:flex;gap:6px;margin-bottom:14px;flex-wrap:wrap}
 .ytab{padding:7px 14px;border:1px solid var(--border);border-radius:20px;background:var(--card);font-size:12px;cursor:pointer;color:var(--muted)}
 .ytab.active{background:var(--primary);color:#fff;border-color:var(--primary)}
 .road-item{display:flex;gap:12px;margin-bottom:14px}
 .road-dot{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:10px;font-weight:700;color:#fff}
-.rd-current{background:var(--accent)}.rd-future{background:#b4b2a9}.rd-done{background:var(--success)}
+.rd-current{background:var(--accent)}.rd-future{background:#b4b2a9}
 .road-info h4{font-size:13px;font-weight:600;color:var(--text);margin-bottom:3px}
 .road-info p{font-size:12px;color:var(--muted);line-height:1.5}
-.summary-card{background:var(--card);border-right:3px solid var(--gold);border-radius:0 12px 12px 0;padding:12px 14px;margin-bottom:10px}
-.summary-card h4{font-size:13px;font-weight:600;color:var(--text);margin-bottom:5px}
-.summary-card p{font-size:12px;color:var(--muted);line-height:1.7}
+.sum-card{background:var(--card);border-right:3px solid var(--gold);border-radius:0 12px 12px 0;padding:12px 14px;margin-bottom:10px}
+.sum-card h4{font-size:13px;font-weight:600;color:var(--text);margin-bottom:5px}
+.sum-card p{font-size:12px;color:var(--muted);line-height:1.7}
+.xp-wrap{background:var(--card);border-radius:12px;padding:12px 14px;margin-bottom:12px;box-shadow:0 1px 3px rgba(0,0,0,0.06)}
+.xp-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.lvl-badge{background:var(--accent);color:#fff;font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px}
+.xp-bg{height:8px;background:var(--bg);border-radius:4px;overflow:hidden}
+.xp-fill{height:100%;background:linear-gradient(90deg,#2e86c1,#27ae60);border-radius:4px;transition:width 0.5s}
+.xp-info{display:flex;justify-content:space-between;font-size:10px;color:var(--muted);margin-top:4px}
+.game-tabs{display:flex;gap:6px;margin-bottom:12px;overflow-x:auto;scrollbar-width:none}
+.game-tabs::-webkit-scrollbar{display:none}
+.gtab{padding:7px 14px;border:1px solid var(--border);border-radius:20px;background:var(--card);font-size:11px;cursor:pointer;color:var(--muted);white-space:nowrap;flex-shrink:0}
+.gtab.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+.play-btn{width:100%;background:var(--accent);color:#fff;border:none;padding:12px;border-radius:12px;font-size:13px;font-weight:600;cursor:pointer;margin-top:4px}
+.play-btn:hover{background:var(--primary)}
+.opt-btn{width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:10px;background:var(--card);font-size:12px;color:var(--text);cursor:pointer;margin-bottom:6px;text-align:right;display:flex;align-items:center;gap:8px}
+.opt-btn.correct{background:#eaf3de;border-color:#27ae60;color:#27500a}
+.opt-btn.wrong{background:#fcebeb;border-color:#e74c3c;color:#501313}
+.opt-letter{width:24px;height:24px;border-radius:50%;background:var(--bg);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:600;flex-shrink:0;color:var(--muted)}
+.exp-box{background:#eaf3de;border-radius:10px;padding:10px;font-size:12px;color:#27500a;line-height:1.7;margin-top:8px;display:none}
+.nxt-btn{width:100%;background:var(--accent);color:#fff;border:none;padding:11px;border-radius:12px;font-size:13px;font-weight:600;cursor:pointer;margin-top:8px;display:none}
+.combo-badge{font-size:12px;font-weight:600;padding:3px 10px;border-radius:20px;border:1px solid var(--border);background:var(--bg);color:var(--muted)}
+.combo-badge.hot{background:#faeeda;border-color:#d4a017;color:#633806}
+.combo-badge.fire{background:#fcebeb;border-color:#e74c3c;color:#501313}
+.ll-row{display:flex;gap:8px;margin-bottom:10px}
+.ll-btn{flex:1;padding:8px;border:1px solid var(--border);border-radius:10px;background:var(--card);font-size:11px;cursor:pointer;color:var(--text);text-align:center}
+.ll-btn.used{opacity:0.35;cursor:not-allowed}
+.match-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:8px}
+.mbtn{padding:9px 6px;border:1px solid var(--border);border-radius:10px;background:var(--card);font-size:11px;cursor:pointer;text-align:center;color:var(--text);min-height:44px;display:flex;align-items:center;justify-content:center;line-height:1.4}
+.mbtn.sel{background:#e6f1fb;border-color:var(--accent);color:#0c447c;border-width:1.5px}
+.mbtn.matched{background:#eaf3de;border-color:#27ae60;color:#27500a;cursor:default}
+.mbtn.wf{background:#fcebeb;border-color:#e74c3c}
+.case-txt{font-size:12px;color:var(--text);background:var(--bg);border-radius:10px;padding:10px;line-height:1.7;margin-bottom:8px}
+.diag-btn{width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:10px;background:var(--card);font-size:12px;color:var(--text);cursor:pointer;margin-bottom:6px;text-align:right}
+.diag-btn.correct{background:#eaf3de;border-color:#27ae60;color:#27500a;font-weight:600}
+.diag-btn.wrong{background:#fcebeb;border-color:#e74c3c;color:#501313}
+.res-wrap{text-align:center;padding:16px 0}
+.res-emoji{font-size:48px;margin-bottom:10px}
+.res-score{font-size:26px;font-weight:700;color:var(--text);margin-bottom:4px}
+.res-label{font-size:12px;color:var(--muted);margin-bottom:14px}
+.toast{padding:9px 14px;border-radius:10px;font-size:12px;font-weight:600;text-align:center;margin-bottom:10px;display:none}
+.toast.show{display:block}
+.toast.good{background:#eaf3de;color:#27500a}
+.toast.bad{background:#fcebeb;color:#501313}
+.toast.info{background:#e6f1fb;color:#0c447c}
+.lvlup-box{background:#e6f1fb;border:1.5px solid var(--accent);border-radius:12px;padding:14px;text-align:center;margin-bottom:12px;display:none}
+.lvlup-box.show{display:block}
 @media(prefers-color-scheme:dark){:root{--bg:#0f1117;--card:#1a1d27;--border:#2d3148;--text:#e8eaf0;--muted:#8b90a7}.topbar{background:#0d2a4a}.num-input-wrap input,textarea{background:#0f1117}}
 </style>
 </head>
@@ -139,12 +174,14 @@ textarea{width:100%;border:1px solid var(--border);border-radius:12px;padding:12
 <div class="topbar-title">⏱ Med Student OS</div>
 <div class="topbar-right">
 <span class="day-badge" id="todayBadge"></span>
-<button class="motivate-btn" onclick="nextMotivation()">✨ تحفيز</button>
+<button class="motivate-btn" onclick="nextMot()">✨ تحفيز</button>
 </div>
 </div>
 <div class="content">
+
+<!-- DASHBOARD -->
 <div class="section active" id="s-dash">
-<div class="motivate-bar"><div class="motivate-text" id="motivateText">الأطباء العظماء لم يولدوا — بُنوا يوماً بعد يوم. كل ساعة تذاكر اليوم هي طريق ينقذ حياة غداً.</div></div>
+<div class="motivate-bar"><div class="motivate-text" id="motText">الأطباء العظماء لم يولدوا — بُنوا يوماً بعد يوم.</div></div>
 <div class="metrics">
 <div class="metric"><div class="num" id="m-days" style="color:var(--accent)">0</div><div class="lbl">أيام مذاكرة</div></div>
 <div class="metric"><div class="num" id="m-hours" style="color:var(--success)">0.0</div><div class="lbl">ساعات إجمالية</div></div>
@@ -156,8 +193,7 @@ textarea{width:100%;border:1px solid var(--border);border-radius:12px;padding:12
 <div class="streak-card sc-green"><div class="sn" id="s-best">0</div><div class="sl">🏆 أفضل</div></div>
 <div class="streak-card sc-gray"><div class="sn" id="s-remain">90</div><div class="sl">📅 متبقي</div></div>
 </div>
-<div class="card">
-<div class="card-title">📊 تقدم المواد</div>
+<div class="card"><div class="card-title">📊 تقدم المواد</div>
 <div class="bar-row"><span class="bar-label">Pathology</span><div class="bar-bg"><div class="bar-fill" id="bar-path" style="width:0%;background:#e74c3c"></div></div><span class="bar-pct" id="pct-path">0%</span></div>
 <div class="bar-row"><span class="bar-label">Anatomy</span><div class="bar-bg"><div class="bar-fill" id="bar-anat" style="width:0%;background:#2e86c1"></div></div><span class="bar-pct" id="pct-anat">0%</span></div>
 <div class="bar-row"><span class="bar-label">Physiology</span><div class="bar-bg"><div class="bar-fill" id="bar-phys" style="width:0%;background:#27ae60"></div></div><span class="bar-pct" id="pct-phys">0%</span></div>
@@ -165,15 +201,22 @@ textarea{width:100%;border:1px solid var(--border);border-radius:12px;padding:12
 <div class="bar-row"><span class="bar-label">English</span><div class="bar-bg"><div class="bar-fill" id="bar-eng" style="width:0%;background:#d4a017"></div></div><span class="bar-pct" id="pct-eng">0%</span></div>
 </div>
 <div class="card"><div class="card-title">📅 هذا الأسبوع</div><div class="week-grid" id="weekGrid"></div></div>
-<div class="card"><div class="card-title">🔥 خريطة الـ 90 يوم</div><div class="heatmap" id="heatmap"></div><div class="hm-legend"><span>بدون</span><div class="hm-swatch hm-1"></div><div class="hm-swatch hm-2"></div><div class="hm-swatch hm-3"></div><span>مكثف</span></div></div>
+<div class="card"><div class="card-title">🔥 خريطة الـ 90 يوم</div><div class="heatmap" id="heatmap"></div></div>
 </div>
+
+<!-- LOG -->
 <div class="section" id="s-log">
-<div class="card">
-<div class="card-title">⏱ سجّل يومك</div>
+<div class="card"><div class="card-title">⏱ سجّل يومك</div>
 <div class="form-row"><label>ساعات المذاكرة</label><div class="range-row"><input type="range" min="0" max="8" step="0.5" value="0" id="inp-hours" oninput="document.getElementById('v-hours').textContent=parseFloat(this.value).toFixed(1)"><span class="range-val" id="v-hours">0.0</span></div></div>
 <div class="form-row"><label>أسئلة MCQ</label><div class="num-row"><div class="num-input-wrap"><label>✅ صح</label><input type="number" min="0" value="0" id="inp-correct"></div><div class="num-input-wrap"><label>❌ غلط</label><input type="number" min="0" value="0" id="inp-wrong"></div></div></div>
 <div class="form-row"><label>English (دقيقة)</label><div class="range-row"><input type="range" min="0" max="60" step="5" value="0" id="inp-eng" oninput="document.getElementById('v-eng').textContent=this.value"><span class="range-val" id="v-eng">0</span></div></div>
-<div class="form-row"><label>المادة الرئيسية</label><div class="subj-pills" id="subjPills"><span class="subj-pill" onclick="pickSubj(this,'Pathology')">Pathology</span><span class="subj-pill" onclick="pickSubj(this,'Anatomy')">Anatomy</span><span class="subj-pill" onclick="pickSubj(this,'Physiology')">Physiology</span><span class="subj-pill" onclick="pickSubj(this,'Pharmacology')">Pharmacology</span><span class="subj-pill" onclick="pickSubj(this,'English')">English</span></div></div>
+<div class="form-row"><label>المادة الرئيسية</label><div class="subj-pills" id="subjPills">
+<span class="subj-pill" onclick="pickSubj(this,'Pathology')">Pathology</span>
+<span class="subj-pill" onclick="pickSubj(this,'Anatomy')">Anatomy</span>
+<span class="subj-pill" onclick="pickSubj(this,'Physiology')">Physiology</span>
+<span class="subj-pill" onclick="pickSubj(this,'Pharmacology')">Pharmacology</span>
+<span class="subj-pill" onclick="pickSubj(this,'English')">English</span>
+</div></div>
 <button class="log-btn" onclick="logDay()">✓ سجّل اليوم</button>
 <div class="log-msg" id="logMsg"></div>
 </div>
@@ -184,9 +227,9 @@ textarea{width:100%;border:1px solid var(--border);border-radius:12px;padding:12
 <div class="goal-row"><span class="goal-label">🎯 دقة MCQ ≥65%</span><span class="goal-val" id="g-a">0%</span><span class="goal-badge gb-neu" id="gb-a">لم يبدأ</span></div>
 </div>
 <div class="card"><div class="card-title">📈 دقة MCQ</div>
-<div class="accuracy-wrap">
+<div class="acc-wrap">
 <div class="acc-circle"><svg width="80" height="80" viewBox="0 0 80 80"><circle cx="40" cy="40" r="30" fill="none" stroke="#e2e8f0" stroke-width="8"/><circle cx="40" cy="40" r="30" fill="none" stroke="#27ae60" stroke-width="8" stroke-dasharray="188.5" stroke-dashoffset="188.5" id="accCircle" stroke-linecap="round"/></svg><div class="acc-pct" id="accPct">0%</div></div>
-<div class="mcq-nums"><div class="mcq-num"><div class="mn" style="color:var(--success)" id="tot-correct">0</div><div class="ml">صح</div></div><div class="mcq-num"><div class="mn" style="color:var(--danger)" id="tot-wrong">0</div><div class="ml">غلط</div></div><div class="mcq-num"><div class="mn" style="color:var(--accent)" id="tot-total">0</div><div class="ml">إجمالي</div></div></div>
+<div class="mcq-nums"><div class="mcq-num"><div class="mn" style="color:var(--success)" id="tot-c">0</div><div class="ml">صح</div></div><div class="mcq-num"><div class="mn" style="color:var(--danger)" id="tot-w">0</div><div class="ml">غلط</div></div><div class="mcq-num"><div class="mn" style="color:var(--accent)" id="tot-t">0</div><div class="ml">إجمالي</div></div></div>
 </div></div>
 <div class="card"><div class="card-title">📊 تقدم المواد</div>
 <div style="display:flex;flex-direction:column;gap:10px">
@@ -202,26 +245,31 @@ textarea{width:100%;border:1px solid var(--border);border-radius:12px;padding:12
 <div class="eng-item"><span class="eng-icon">🎙</span><span class="eng-label">Speaking</span><div class="eng-bar-bg"><div class="eng-bar-f" id="eb-speak" style="width:0%"></div></div><span class="eng-pct" id="ep-speak">0%</span></div>
 <div class="eng-item"><span class="eng-icon">✍️</span><span class="eng-label">Writing</span><div class="eng-bar-bg"><div class="eng-bar-f" id="eb-write" style="width:0%"></div></div><span class="eng-pct" id="ep-write">0%</span></div>
 <div style="margin-top:12px;display:flex;flex-direction:column;gap:8px">
-<div class="eng-slider-row"><span>Reading</span><input type="range" min="0" max="100" step="5" value="0" oninput="updateEng('read',this.value)"></div>
-<div class="eng-slider-row"><span>Listening</span><input type="range" min="0" max="100" step="5" value="0" oninput="updateEng('list',this.value)"></div>
-<div class="eng-slider-row"><span>Speaking</span><input type="range" min="0" max="100" step="5" value="0" oninput="updateEng('speak',this.value)"></div>
-<div class="eng-slider-row"><span>Writing</span><input type="range" min="0" max="100" step="5" value="0" oninput="updateEng('write',this.value)"></div>
+<div class="eng-sl"><span>Reading</span><input type="range" min="0" max="100" step="5" value="0" oninput="updateEng('read',this.value)"></div>
+<div class="eng-sl"><span>Listening</span><input type="range" min="0" max="100" step="5" value="0" oninput="updateEng('list',this.value)"></div>
+<div class="eng-sl"><span>Speaking</span><input type="range" min="0" max="100" step="5" value="0" oninput="updateEng('speak',this.value)"></div>
+<div class="eng-sl"><span>Writing</span><input type="range" min="0" max="100" step="5" value="0" oninput="updateEng('write',this.value)"></div>
 </div></div>
 </div>
+
+<!-- SUBJECTS -->
 <div class="section" id="s-subj">
-<div class="subj-tabs"><span class="stab active" onclick="showSubj('path',this)">Pathology</span><span class="stab" onclick="showSubj('anat',this)">Anatomy</span><span class="stab" onclick="showSubj('phys',this)">Physiology</span><span class="stab" onclick="showSubj('pharm',this)">Pharmacology</span><span class="stab" onclick="showSubj('eng',this)">English</span></div>
+<div class="stabs"><span class="stab active" onclick="showSubj('path',this)">Pathology</span><span class="stab" onclick="showSubj('anat',this)">Anatomy</span><span class="stab" onclick="showSubj('phys',this)">Physiology</span><span class="stab" onclick="showSubj('pharm',this)">Pharmacology</span><span class="stab" onclick="showSubj('eng',this)">English</span></div>
 <div id="subjContent"></div>
 </div>
+
+<!-- STUDY -->
 <div class="section" id="s-study">
-<div class="timer-card"><div style="font-size:12px;color:rgba(255,255,255,0.8)">جلسة المذاكرة</div><div class="timer-display" id="timerDisp">25:00</div><div class="timer-label" id="timerLbl">Pomodoro — ركّز 25 دقيقة</div><div class="timer-btns"><button class="timer-btn" onclick="startTimer()">▶ ابدأ</button><button class="timer-btn" onclick="pauseTimer()">⏸ توقف</button><button class="timer-btn" onclick="resetTimer()">↺ إعادة</button></div></div>
+<div class="timer-card"><div style="font-size:12px;color:rgba(255,255,255,0.8)">جلسة المذاكرة</div><div class="timer-display" id="timerDisp">25:00</div><div class="timer-label" id="timerLbl">Pomodoro — ركّز 25 دقيقة</div><div class="timer-btns"><button class="timer-btn" onclick="startTimer()">▶️ ابدأ</button><button class="timer-btn" onclick="pauseTimer()">⏸ توقف</button><button class="timer-btn" onclick="resetTimer()">↺ إعادة</button></div></div>
 <div class="card"><div class="card-title">🧠 أنماط المذاكرة</div>
 <div class="mode-card sel" onclick="pickMode(this,1500,'Pomodoro 25 دقيقة')"><div class="mode-head"><span class="mode-icon">⏱</span><span class="mode-title">Pomodoro (25-5)</span></div><div class="mode-desc">25 دقيقة تركيز + 5 راحة</div></div>
 <div class="mode-card" onclick="pickMode(this,3000,'Deep Work 50 دقيقة')"><div class="mode-head"><span class="mode-icon">🧠</span><span class="mode-title">Deep Work (50-10)</span></div><div class="mode-desc">50 دقيقة تركيز عميق</div></div>
 <div class="mode-card" onclick="pickMode(this,1200,'Active Recall 20 دقيقة')"><div class="mode-head"><span class="mode-icon">🔄</span><span class="mode-title">Active Recall (20)</span></div><div class="mode-desc">اقرأ ثم أغلق وتذكر</div></div>
 <div class="mode-card" onclick="pickMode(this,300,'Feynman 5 دقائق')"><div class="mode-head"><span class="mode-icon">🗣</span><span class="mode-title">Feynman Technique</span></div><div class="mode-desc">اشرح بصوت عالٍ</div></div>
 </div>
-<div class="card"><div class="card-title">❓ أسئلة تدريبية</div><div id="mcqArea"></div></div>
 </div>
+
+<!-- TRANSLATOR -->
 <div class="section" id="s-trans">
 <div class="card"><div class="card-title">🌐 المترجم الطبي</div>
 <div class="tr-tabs"><span class="tr-tab active" onclick="setTrMode('ar-en',this)">عربي←إنجليزي</span><span class="tr-tab" onclick="setTrMode('en-ar',this)">إنجليزي←عربي</span><span class="tr-tab" onclick="setTrMode('explain',this)">شرح المصطلح</span></div>
@@ -232,113 +280,344 @@ textarea{width:100%;border:1px solid var(--border);border-radius:12px;padding:12
 <div class="term-card"><h4><span class="keyword">Apoptosis</span> — موت الخلية المبرمج</h4><p>موت الخلية المتحكم فيه بدون التهاب.</p></div>
 <div class="term-card"><h4><span class="keyword">Ischemia</span> — نقص التروية</h4><p>نقص تدفق الدم → نقص أكسجين → Infarction.</p></div>
 <div class="term-card"><h4><span class="keyword">Pharmacokinetics</span> — الحركية الدوائية</h4><p>ADME: Absorption→Distribution→Metabolism→Excretion</p></div>
-<div class="term-card"><h4><span class="keyword">Neoplasia</span> — الورم</h4><p>Benign لا ينتشر. Malignant يغزو ويشكل Metastasis.</p></div>
 </div>
 </div>
+
+<!-- GAMES -->
+<div class="section" id="s-games">
+<div class="xp-wrap">
+<div class="xp-top"><span class="lvl-badge" id="lvl-badge">Lv.1 طالب طب</span><span style="font-size:11px;color:var(--muted)" id="xp-label">0/100 XP</span></div>
+<div class="xp-bg"><div class="xp-fill" id="xp-fill" style="width:0%"></div></div>
+<div class="xp-info"><span>مستواك</span><span id="total-xp">إجمالي: 0 XP</span></div>
+</div>
+<div class="lvlup-box" id="lvlup-box"><div style="font-size:15px;font-weight:600;color:#0c447c" id="lvlup-title">🎉 Level Up!</div><div style="font-size:12px;color:#185fa5" id="lvlup-sub"></div></div>
+<div class="toast" id="toast"></div>
+<div class="card" style="background:var(--bg);box-shadow:none;padding:0 0 4px 0">
+<div class="game-tabs">
+<span class="gtab active" onclick="switchGame('mcq',this)">⚔️ تحدي MCQ</span>
+<span class="gtab" onclick="switchGame('match',this)">🧩 مطابقة</span>
+<span class="gtab" onclick="switchGame('case',this)">🧠 تشخيص</span>
+</div>
+</div>
+<div id="g-mcq">
+<div class="card" id="mcq-home">
+<div style="text-align:center;padding:8px 0">
+<div style="font-size:36px;margin-bottom:8px">⚔️</div>
+<div style="font-size:15px;font-weight:600;color:var(--text);margin-bottom:4px">تحدي MCQ</div>
+<div style="font-size:12px;color:var(--muted);margin-bottom:14px">10 أسئلة — كومبو يضاعف نقاطك — 3 مساعدات</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px">
+<div style="background:var(--bg);border-radius:10px;padding:10px;text-align:center"><div style="font-size:18px;font-weight:700;color:#27ae60">+10</div><div style="font-size:10px;color:var(--muted)">إجابة صح</div></div>
+<div style="background:var(--bg);border-radius:10px;padding:10px;text-align:center"><div style="font-size:18px;font-weight:700;color:#d4a017">x2-x4</div><div style="font-size:10px;color:var(--muted)">مضاعف كومبو</div></div>
+</div>
+<button class="play-btn" onclick="startMCQ()">▶️ ابدأ التحدي</button>
+</div></div>
+<div class="card hidden" id="mcq-play">
+<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px">
+<span style="font-size:11px;color:var(--muted)" id="mcq-ctr">1/10</span>
+<span class="combo-badge" id="combo-badge">x1</span>
+<span style="font-size:13px;font-weight:700;color:var(--accent)" id="mcq-pts">0</span>
+<span style="font-size:13px;font-weight:700;color:var(--danger)" id="mcq-time">30s</span>
+</div>
+<div style="height:5px;background:var(--bg);border-radius:3px;overflow:hidden;margin-bottom:10px"><div style="height:100%;border-radius:3px;transition:width 0.1s linear;background:#2e86c1" id="timer-bar"></div></div>
+<div class="ll-row">
+<button class="ll-btn" id="ll-50" onclick="use5050()">50:50</button>
+<button class="ll-btn" id="ll-t" onclick="useTime()">+15ث</button>
+<button class="ll-btn" id="ll-s" onclick="useSkip()">تخطي</button>
+</div>
+<div style="font-size:13px;font-weight:500;color:var(--text);line-height:1.6;margin-bottom:12px;min-height:48px" id="mcq-q"></div>
+<div id="mcq-opts"></div>
+<div class="exp-box" id="mcq-exp"></div>
+<button class="nxt-btn" id="mcq-nxt" onclick="nextMCQ()">التالي ←</button>
+</div>
+<div class="card hidden" id="mcq-result">
+<div class="res-wrap">
+<div class="res-emoji" id="mcq-em">🏆</div>
+<div class="res-score" id="mcq-rs"></div>
+<div class="res-label" id="mcq-rl"></div>
+<button class="play-btn" onclick="resetMCQ()">↺ العب مجدداً</button>
+</div></div>
+</div>
+<div id="g-match" style="display:none">
+<div class="card">
+<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+<div style="font-size:13px;font-weight:600;color:var(--text)">🧩 طابق المصطلح بتعريفه</div>
+<span style="font-size:13px;font-weight:700;color:var(--accent)" id="match-pts">0</span>
+</div>
+<div style="display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin-bottom:8px">
+<span id="match-prog">0/6</span><span>⏱ <span id="match-secs">60</span>ث</span>
+</div>
+<div style="height:5px;background:var(--bg);border-radius:3px;overflow:hidden;margin-bottom:10px"><div style="height:100%;background:#27ae60;border-radius:3px;transition:width 0.5s" id="match-tbar" ></div></div>
+<div style="font-size:11px;font-weight:600;color:var(--muted);margin-bottom:4px">المصطلحات</div>
+<div class="match-grid" id="match-terms"></div>
+<div style="font-size:11px;font-weight:600;color:var(--muted);margin-bottom:4px">التعريفات</div>
+<div class="match-grid" id="match-defs"></div>
+<div style="font-size:12px;text-align:center;color:var(--muted);min-height:20px;margin-top:6px" id="match-fb">اضغط مصطلحاً ثم تعريفه</div>
+<button class="play-btn" id="match-again" style="margin-top:10px;display:none" onclick="initMatch()">↺ جولة جديدة</button>
+</div>
+</div>
+<div id="g-case" style="display:none">
+<div class="card" id="case-play">
+<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+<span style="font-size:11px;color:var(--muted)" id="case-ctr">حالة 1/5</span>
+<span style="font-size:13px;font-weight:700;color:var(--accent)" id="case-pts">0</span>
+</div>
+<div style="font-size:11px;font-weight:600;color:var(--muted);margin-bottom:4px">📋 الحالة السريرية</div>
+<div class="case-txt" id="case-txt"></div>
+<div style="font-size:11px;font-weight:600;color:var(--muted);margin-bottom:4px">🔬 الفحوصات</div>
+<div class="case-txt" id="case-labs"></div>
+<div style="font-size:11px;font-weight:600;color:var(--muted);margin-bottom:6px">🩺 التشخيص الأرجح؟</div>
+<div id="case-opts"></div>
+<div class="exp-box" id="case-exp"></div>
+<button class="nxt-btn" id="case-nxt" onclick="nextCase()">الحالة التالية ←</button>
+</div>
+<div class="card hidden" id="case-result">
+<div class="res-wrap">
+<div class="res-emoji" id="case-em">🩺</div>
+<div class="res-score" id="case-rs"></div>
+<div class="res-label" id="case-rl"></div>
+<button class="play-btn" onclick="resetCase()">↺ حالات جديدة</button>
+</div></div>
+</div>
+</div>
+
+<!-- ROADMAP -->
 <div class="section" id="s-road">
 <div class="card"><div class="card-title">🗺 خارطة طريقك للتخرج</div>
-<div class="year-tabs"><span class="ytab active" onclick="showYear(3,this)">سنة 3 ← أنت هنا</span><span class="ytab" onclick="showYear(4,this)">سنة 4</span><span class="ytab" onclick="showYear(5,this)">سنة 5</span><span class="ytab" onclick="showYear(6,this)">انترن+SMLE</span></div>
+<div class="ytabs"><span class="ytab active" onclick="showYear(3,this)">سنة 3</span><span class="ytab" onclick="showYear(4,this)">سنة 4</span><span class="ytab" onclick="showYear(5,this)">سنة 5</span><span class="ytab" onclick="showYear(6,this)">SMLE</span></div>
 <div id="yearContent"></div>
 </div>
 <div class="card"><div class="card-title">📄 ملخصات ذكية</div>
-<div class="summary-card"><h4>Cell Injury</h4><p>Reversible: تورم | Irreversible: Pyknosis→Karyorrhexis→Karyolysis | Necrosis: Coagulative(قلب) Liquefactive(دماغ) Caseous(TB)</p></div>
-<div class="summary-card"><h4>نصيحة SMLE</h4><p>اقرأ آخر سطر أولاً ← حدد المطلوب ← الكلمة المفتاحية ← المنطق السريري</p></div>
+<div class="sum-card"><h4>Cell Injury</h4><p>Reversible: تورم | Irreversible: Pyknosis→Karyorrhexis→Karyolysis | Necrosis: Coagulative(قلب) Liquefactive(دماغ) Caseous(TB)</p></div>
+<div class="sum-card"><h4>نصيحة SMLE</h4><p>اقرأ آخر سطر أولاً ← حدد المطلوب ← الكلمة المفتاحية ← المنطق السريري</p></div>
 </div>
 </div>
+
 </div>
 <nav class="bottom-nav">
 <button class="nav-btn active" onclick="showSection('dash',this)">🏠<br>الرئيسية</button>
 <button class="nav-btn" onclick="showSection('log',this)">📊<br>تتبعي</button>
 <button class="nav-btn" onclick="showSection('subj',this)">📚<br>المواد</button>
-<button class="nav-btn" onclick="showSection('study',this)">🧠<br>المذاكرة</button>
+<button class="nav-btn" onclick="showSection('study',this)">⏱<br>المذاكرة</button>
+<button class="nav-btn" onclick="showSection('games',this)">🎮<br>الألعاب</button>
 <button class="nav-btn" onclick="showSection('trans',this)">🌐<br>المترجم</button>
 <button class="nav-btn" onclick="showSection('road',this)">🗺<br>الخارطة</button>
 </nav>
 <script>
-let state=JSON.parse(localStorage.getItem('medos')||'{}');
-const def={days:0,hours:0,correct:0,wrong:0,streak:0,bestStreak:0,lastDay:-1,currentDay:0,heatmap:new Array(90).fill(0),weekData:new Array(7).fill(0),todayHours:0,todayMCQ:0,todayEng:0};
-Object.keys(def).forEach(k=>{if(state[k]===undefined)state[k]=def[k]});
-if(!Array.isArray(state.heatmap))state.heatmap=new Array(90).fill(0);
-if(!Array.isArray(state.weekData))state.weekData=new Array(7).fill(0);
-function save(){localStorage.setItem('medos',JSON.stringify(state))}
-const motivations=["الأطباء العظماء لم يولدوا — بُنوا يوماً بعد يوم.","الفرق بين طبيب ممتاز وطبيب عادي هو ما فعله حين أراد الراحة.","كل مريض ستعالجه يستحق أفضل نسخة منك.","تعب اليوم في الكتب راحة الغد في العيادة.","النجاح في الطب تراكم جلسات لم تُؤجَّل.","اليوم الذي تتخرج فيه نتيجة كل يوم قررت أن تستمر."];
-let motIdx=0;
-function nextMotivation(){motIdx=(motIdx+1)%motivations.length;document.getElementById('motivateText').textContent=motivations[motIdx]}
-document.getElementById('todayBadge').textContent=new Date().toLocaleDateString('ar-SA',{weekday:'short',day:'numeric',month:'short'});
-function showSection(id,btn){document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));document.querySelectorAll('.nav-btn').forEach(b=>b.classList.remove('active'));document.getElementById('s-'+id).classList.add('active');btn.classList.add('active');if(id==='subj')renderSubj('path');if(id==='study')renderMCQ();if(id==='road')renderYear(3)}
-function pickSubj(el,name){document.querySelectorAll('.subj-pill').forEach(p=>p.classList.remove('sel'));el.classList.add('sel')}
-function logDay(){
-const hrs=parseFloat(document.getElementById('inp-hours').value);
-const correct=parseInt(document.getElementById('inp-correct').value)||0;
-const wrong=parseInt(document.getElementById('inp-wrong').value)||0;
-const eng=parseInt(document.getElementById('inp-eng').value)||0;
-if(hrs===0&&correct===0&&eng===0){showMsg('أضف على الأقل ساعة أو سؤال','#e74c3c');return}
-state.days++;state.hours=Math.round((state.hours+hrs)*10)/10;
-state.correct+=correct;state.wrong+=wrong;
-state.todayHours=hrs;state.todayMCQ=correct+wrong;state.todayEng=eng;
-state.heatmap[Math.min(state.currentDay,89)]=hrs<1?1:hrs<2?2:3;
-const wd=new Date().getDay();
-state.weekData[wd]=Math.round((state.weekData[wd]+hrs)*10)/10;
-if(state.lastDay===state.currentDay-1){state.streak++}else if(state.lastDay!==state.currentDay){state.streak=1}
-state.bestStreak=Math.max(state.bestStreak,state.streak);
-state.lastDay=state.currentDay;state.currentDay++;
-save();updateAllUI();showMsg('✅ تم التسجيل!','#27ae60');
-document.getElementById('inp-hours').value=0;document.getElementById('v-hours').textContent='0.0';
-document.getElementById('inp-correct').value=0;document.getElementById('inp-wrong').value=0;
-document.getElementById('inp-eng').value=0;document.getElementById('v-eng').textContent='0';
-document.querySelectorAll('.subj-pill').forEach(p=>p.classList.remove('sel'));
+let ST=JSON.parse(localStorage.getItem('medos')||'{}');
+const DEF={days:0,hours:0,correct:0,wrong:0,streak:0,bestStreak:0,lastDay:-1,currentDay:0,heatmap:new Array(90).fill(0),weekData:new Array(7).fill(0),todayHours:0,todayMCQ:0,todayEng:0,xp:0,totalXp:0,level:1,gameStreak:0,gameBest:0};
+Object.keys(DEF).forEach(k=>{if(ST[k]===undefined)ST[k]=DEF[k]});
+if(!Array.isArray(ST.heatmap))ST.heatmap=new Array(90).fill(0);
+if(!Array.isArray(ST.weekData))ST.weekData=new Array(7).fill(0);
+function save(){localStorage.setItem('medos',JSON.stringify(ST))}
+
+const LEVELS=[{xp:0,n:'طالب طب'},{xp:100,n:'مقيم مبتدئ'},{xp:250,n:'مقيم متقدم'},{xp:500,n:'طبيب عام'},{xp:900,n:'أخصائي'},{xp:1500,n:'استشاري'},{xp:2500,n:'طبيب خبير'}];
+function addXP(amt){
+  ST.totalXp+=amt;save();updateXPBar();
+  showToast('+'+amt+' XP','info');
 }
-function showMsg(txt,color){const el=document.getElementById('logMsg');el.textContent=txt;el.style.color=color;setTimeout(()=>el.textContent='',3000)}
+function updateXPBar(){
+  let lv=0;for(let i=LEVELS.length-1;i>=0;i--){if(ST.totalXp>=LEVELS[i].xp){lv=i;break;}}
+  const cur=LEVELS[lv].xp,next=LEVELS[lv+1]?LEVELS[lv+1].xp:cur+500;
+  const pct=Math.min(100,Math.round((ST.totalXp-cur)/(next-cur)*100));
+  const el=document.getElementById('xp-fill');if(el)el.style.width=pct+'%';
+  const lb=document.getElementById('lvl-badge');if(lb)lb.textContent='Lv.'+(lv+1)+' '+LEVELS[lv].n;
+  const xl=document.getElementById('xp-label');if(xl)xl.textContent=(ST.totalXp-cur)+'/'+(next-cur)+' XP';
+  const tx=document.getElementById('total-xp');if(tx)tx.textContent='إجمالي: '+ST.totalXp+' XP';
+  if(lv+1>ST.level){ST.level=lv+1;const b=document.getElementById('lvlup-box');if(b){document.getElementById('lvlup-title').textContent='🎉 Level '+(lv+1)+' — '+LEVELS[lv].n+'!';document.getElementById('lvlup-sub').textContent='أحسنت! واصل';b.classList.add('show');setTimeout(()=>b.classList.remove('show'),3000);}}
+}
+function showToast(msg,type){const t=document.getElementById('toast');if(!t)return;t.textContent=msg;t.className='toast '+type+' show';clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('show'),2000);}
+
+const MOTS=["الأطباء العظماء لم يولدوا — بُنوا يوماً بعد يوم.","الفرق بين طبيب ممتاز وطبيب عادي هو ما فعله حين أراد الراحة.","كل مريض ستعالجه يستحق أفضل نسخة منك.","تعب اليوم في الكتب راحة الغد في العيادة.","النجاح في الطب تراكم جلسات لم تُؤجَّل."];
+let mIdx=0;
+function nextMot(){mIdx=(mIdx+1)%MOTS.length;document.getElementById('motText').textContent=MOTS[mIdx];}
+document.getElementById('todayBadge').textContent=new Date().toLocaleDateString('ar-SA',{weekday:'short',day:'numeric',month:'short'});
+
+function showSection(id,btn){
+  document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.nav-btn').forEach(b=>b.classList.remove('active'));
+  document.getElementById('s-'+id).classList.add('active');btn.classList.add('active');
+  if(id==='subj')renderSubj('path');
+  if(id==='road')renderYear(3);
+  if(id==='games'){updateXPBar();initMatch();}
+}
+
+function pickSubj(el,n){document.querySelectorAll('.subj-pill').forEach(p=>p.classList.remove('sel'));el.classList.add('sel');}
+
+function logDay(){
+  const hrs=parseFloat(document.getElementById('inp-hours').value);
+  const correct=parseInt(document.getElementById('inp-correct').value)||0;
+  const wrong=parseInt(document.getElementById('inp-wrong').value)||0;
+  const eng=parseInt(document.getElementById('inp-eng').value)||0;
+  if(hrs===0&&correct===0&&eng===0){showLogMsg('أضف على الأقل ساعة أو سؤال','#e74c3c');return;}
+  ST.days++;ST.hours=Math.round((ST.hours+hrs)*10)/10;ST.correct+=correct;ST.wrong+=wrong;
+  ST.todayHours=hrs;ST.todayMCQ=correct+wrong;ST.todayEng=eng;
+  ST.heatmap[Math.min(ST.currentDay,89)]=hrs<1?1:hrs<2?2:3;
+  const wd=new Date().getDay();ST.weekData[wd]=Math.round((ST.weekData[wd]+hrs)*10)/10;
+  if(ST.lastDay===ST.currentDay-1){ST.streak++;}else if(ST.lastDay!==ST.currentDay){ST.streak=1;}
+  ST.bestStreak=Math.max(ST.bestStreak,ST.streak);ST.lastDay=ST.currentDay;ST.currentDay++;
+  save();updateAllUI();showLogMsg('✅ تم التسجيل!','#27ae60');
+  document.getElementById('inp-hours').value=0;document.getElementById('v-hours').textContent='0.0';
+  document.getElementById('inp-correct').value=0;document.getElementById('inp-wrong').value=0;
+  document.getElementById('inp-eng').value=0;document.getElementById('v-eng').textContent='0';
+  document.querySelectorAll('.subj-pill').forEach(p=>p.classList.remove('sel'));
+}
+function showLogMsg(txt,color){const el=document.getElementById('logMsg');el.textContent=txt;el.style.color=color;setTimeout(()=>el.textContent='',3000);}
+
 function updateAllUI(){
-document.getElementById('m-days').textContent=state.days;
-document.getElementById('m-hours').textContent=state.hours.toFixed(1);
-document.getElementById('m-mcq').textContent=state.correct+state.wrong;
-const tot=state.correct+state.wrong;const acc=tot>0?Math.round(state.correct/tot*100):0;
-document.getElementById('m-acc').textContent=acc+'%';
-document.getElementById('m-acc').style.color=acc>=65?'#27ae60':acc>=40?'#d4a017':'#e74c3c';
-document.getElementById('s-streak').textContent=state.streak;
-document.getElementById('s-best').textContent=state.bestStreak;
-document.getElementById('s-remain').textContent=Math.max(0,90-state.currentDay);
-document.getElementById('tot-correct').textContent=state.correct;
-document.getElementById('tot-wrong').textContent=state.wrong;
-document.getElementById('tot-total').textContent=tot;
-document.getElementById('accPct').textContent=acc+'%';
-const offset=188.5-(188.5*acc/100);
-document.getElementById('accCircle').style.strokeDashoffset=Math.round(offset*10)/10;
-document.getElementById('accCircle').style.stroke=acc>=65?'#27ae60':acc>=40?'#d4a017':'#e74c3c';
-updateGoals();renderHeatmap();renderWeek();
+  document.getElementById('m-days').textContent=ST.days;
+  document.getElementById('m-hours').textContent=ST.hours.toFixed(1);
+  document.getElementById('m-mcq').textContent=ST.correct+ST.wrong;
+  const tot=ST.correct+ST.wrong,acc=tot>0?Math.round(ST.correct/tot*100):0;
+  document.getElementById('m-acc').textContent=acc+'%';
+  document.getElementById('m-acc').style.color=acc>=65?'#27ae60':acc>=40?'#d4a017':'#e74c3c';
+  document.getElementById('s-streak').textContent=ST.streak;
+  document.getElementById('s-best').textContent=ST.bestStreak;
+  document.getElementById('s-remain').textContent=Math.max(0,90-ST.currentDay);
+  document.getElementById('tot-c').textContent=ST.correct;
+  document.getElementById('tot-w').textContent=ST.wrong;
+  document.getElementById('tot-t').textContent=tot;
+  document.getElementById('accPct').textContent=acc+'%';
+  document.getElementById('accCircle').style.strokeDashoffset=Math.round(188.5-(188.5*acc/100));
+  document.getElementById('accCircle').style.stroke=acc>=65?'#27ae60':acc>=40?'#d4a017':'#e74c3c';
+  updateGoals();renderHeatmap();renderWeek();
 }
 function updateGoals(){
-const h=state.todayHours||0,m=state.todayMCQ||0,e=state.todayEng||0;
-const tot=state.correct+state.wrong;const acc=tot>0?Math.round(state.correct/tot*100):0;
-setGoal('h',h+'/2h',h>=2?'ok':h>0?'warn':'neu',h>=2?'محقق':h>0?'جزئي':'لم يبدأ');
-setGoal('m',m+'/20',m>=20?'ok':m>0?'warn':'neu',m>=20?'محقق':m>0?'جزئي':'لم يبدأ');
-setGoal('e',e+'/30',e>=30?'ok':e>0?'warn':'neu',e>=30?'محقق':e>0?'جزئي':'لم يبدأ');
-setGoal('a',acc+'%',tot===0?'neu':acc>=65?'ok':acc>=50?'warn':'no',tot===0?'لم يبدأ':acc>=65?'ممتاز':acc>=50?'قريب':'تحت الهدف');
+  const h=ST.todayHours||0,m=ST.todayMCQ||0,e=ST.todayEng||0;
+  const tot=ST.correct+ST.wrong,acc=tot>0?Math.round(ST.correct/tot*100):0;
+  setGoal('h',h+'/2h',h>=2?'ok':h>0?'warn':'neu',h>=2?'محقق':h>0?'جزئي':'لم يبدأ');
+  setGoal('m',m+'/20',m>=20?'ok':m>0?'warn':'neu',m>=20?'محقق':m>0?'جزئي':'لم يبدأ');
+  setGoal('e',e+'/30',e>=30?'ok':e>0?'warn':'neu',e>=30?'محقق':e>0?'جزئي':'لم يبدأ');
+  setGoal('a',acc+'%',tot===0?'neu':acc>=65?'ok':acc>=50?'warn':'no',tot===0?'لم يبدأ':acc>=65?'ممتاز':acc>=50?'قريب':'تحت الهدف');
 }
-function setGoal(k,val,status,label){document.getElementById('g-'+k).textContent=val;const b=document.getElementById('gb-'+k);b.className='goal-badge gb-'+status;b.textContent=label}
-function updateBar(key,val){document.getElementById('bar-'+key).style.width=val+'%';document.getElementById('pct-'+key).textContent=val+'%';const si=document.getElementById('spi-'+key);if(si)si.textContent=val+'%'}
-function updateEng(key,val){document.getElementById('eb-'+key).style.width=val+'%';document.getElementById('ep-'+key).textContent=val+'%'}
-function renderHeatmap(){document.getElementById('heatmap').innerHTML=state.heatmap.map((v,i)=>`<div class="hm-cell hm-${v}" title="يوم ${i+1}"></div>`).join('')}
-function renderWeek(){const days=['أحد','اثن','ثلا','أرب','خمس','جمع','سبت'];const today=new Date().getDay();document.getElementById('weekGrid').innerHTML=days.map((d,i)=>{const dt=new Date();dt.setDate(dt.getDate()-(today-i));return`<div class="day-cell${i===today?' today':''}${state.weekData[i]>0?' done':''}"><div class="dn">${d}</div><div class="dd">${dt.getDate()}</div><div class="dh">${state.weekData[i]>0?state.weekData[i].toFixed(1)+'h':''}</div></div>`}).join('')}
-const subjData={path:{title:'Pathology',color:'#e74c3c',topics:['Cell Injury & Death','Inflammation','Neoplasia','Hemodynamics','Immunopathology'],res:['Pathoma','Robbins Pathology','Osmosis Videos','First Aid']},anat:{title:'Anatomy',color:'#2e86c1',topics:['Upper Limb','Thorax & Heart','Abdomen','Head & Neck','Neuroanatomy'],res:["Moore's Anatomy","Gray's Anatomy",'Draw it to Know it','Acland Videos']},phys:{title:'Physiology',color:'#27ae60',topics:['Cardiovascular','Renal','Respiratory','Endocrine','GI'],res:['Guyton & Hall','Dr. Najeeb (YouTube)','BRS Physiology','Ninja Physiology']},pharm:{title:'Pharmacology',color:'#8e44ad',topics:['Pharmacokinetics ADME','ANS Drugs','CV Drugs','Antibiotics','CNS Drugs'],res:['Sketchy Pharm','Katzung','USMLE Rx','Flashcards']},eng:{title:'English Medical',color:'#d4a017',topics:['Vocabulary 10/day','Reading StatPearls','Listening Osmosis','Speaking Cases','Writing SOAP'],res:['StatPearls','NEJM Cases','Curbsiders Podcast','YouGlish']}};
-function showSubj(key,el){document.querySelectorAll('.stab').forEach(t=>t.classList.remove('active'));el.classList.add('active');renderSubj(key)}
-function renderSubj(key){const s=subjData[key];document.getElementById('subjContent').innerHTML=`<div class="card"><div class="card-title" style="color:${s.color}">📚 ${s.title}</div>${s.topics.map((t,i)=>`<div class="topic-item"><div class="topic-num" style="background:${s.color}">${i+1}</div>${t}</div>`).join('')}</div><div class="card"><div class="card-title">🔗 المصادر</div>${s.res.map(r=>`<div class="res-item"><div class="res-dot" style="background:${s.color}"></div>${r}</div>`).join('')}</div>`}
+function setGoal(k,val,s,l){document.getElementById('g-'+k).textContent=val;const b=document.getElementById('gb-'+k);b.className='goal-badge gb-'+s;b.textContent=l;}
+function updateBar(k,v){document.getElementById('bar-'+k).style.width=v+'%';document.getElementById('pct-'+k).textContent=v+'%';const s=document.getElementById('spi-'+k);if(s)s.textContent=v+'%';}
+function updateEng(k,v){document.getElementById('eb-'+k).style.width=v+'%';document.getElementById('ep-'+k).textContent=v+'%';}
+function renderHeatmap(){document.getElementById('heatmap').innerHTML=ST.heatmap.map((v,i)=>`<div class="hm-cell hm-${v}" title="يوم ${i+1}"></div>`).join('');}
+function renderWeek(){const days=['أحد','اثن','ثلا','أرب','خمس','جمع','سبت'],today=new Date().getDay();document.getElementById('weekGrid').innerHTML=days.map((d,i)=>{const dt=new Date();dt.setDate(dt.getDate()-(today-i));return`<div class="day-cell${i===today?' today':''}${ST.weekData[i]>0?' done':''}"><div class="dn">${d}</div><div class="dd">${dt.getDate()}</div><div class="dh">${ST.weekData[i]>0?ST.weekData[i].toFixed(1)+'h':''}</div></div>`;}).join('');}
+
+const subjData={path:{title:'Pathology',color:'#e74c3c',topics:['Cell Injury & Death','Inflammation','Neoplasia','Hemodynamics','Immunopathology'],res:['Pathoma','Robbins Pathology','Osmosis Videos','First Aid']},anat:{title:'Anatomy',color:'#2e86c1',topics:['Upper Limb','Thorax & Heart','Abdomen','Head & Neck','Neuroanatomy'],res:["Moore's Anatomy","Gray's Anatomy",'Draw it to Know it','Acland Videos']},phys:{title:'Physiology',color:'#27ae60',topics:['Cardiovascular','Renal','Respiratory','Endocrine','GI'],res:['Guyton & Hall','Dr. Najeeb (YouTube)','BRS Physiology','Physiology Ninja']},pharm:{title:'Pharmacology',color:'#8e44ad',topics:['Pharmacokinetics ADME','ANS Drugs','CV Drugs','Antibiotics','CNS Drugs'],res:['Sketchy Pharm','Katzung','USMLE Rx','Flashcards']},eng:{title:'English Medical',color:'#d4a017',topics:['Vocabulary 10/day','Reading StatPearls','Listening Osmosis','Speaking Cases','Writing SOAP'],res:['StatPearls','NEJM Cases','Curbsiders Podcast','YouGlish']}};
+function showSubj(k,el){document.querySelectorAll('.stab').forEach(t=>t.classList.remove('active'));el.classList.add('active');renderSubj(k);}
+function renderSubj(k){const s=subjData[k];document.getElementById('subjContent').innerHTML=`<div class="card"><div class="card-title" style="color:${s.color}">📚 ${s.title}</div>${s.topics.map((t,i)=>`<div class="topic-item"><div class="topic-num" style="background:${s.color}">${i+1}</div>${t}</div>`).join('')}</div><div class="card"><div class="card-title">🔗 المصادر</div>${s.res.map(r=>`<div class="res-item"><div class="res-dot" style="background:${s.color}"></div>${r}</div>`).join('')}</div>`;}
+
 let timerVal=1500,timerRunning=false,timerInt=null;
-function startTimer(){if(timerRunning)return;timerRunning=true;timerInt=setInterval(()=>{if(timerVal<=0){clearInterval(timerInt);timerRunning=false;document.getElementById('timerLbl').textContent='✅ انتهت — خذ راحة!';return}timerVal--;const m=Math.floor(timerVal/60),s=timerVal%60;document.getElementById('timerDisp').textContent=`${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`},1000)}
-function pauseTimer(){clearInterval(timerInt);timerRunning=false}
-function resetTimer(){clearInterval(timerInt);timerRunning=false;timerVal=1500;document.getElementById('timerDisp').textContent='25:00'}
-function pickMode(el,secs,lbl){document.querySelectorAll('.mode-card').forEach(c=>c.classList.remove('sel'));el.classList.add('sel');clearInterval(timerInt);timerRunning=false;timerVal=secs;const m=Math.floor(secs/60);document.getElementById('timerDisp').textContent=`${String(m).padStart(2,'0')}:00`;document.getElementById('timerLbl').textContent=lbl}
-const mcqs=[{q:'A 60yo man has MI. Biopsy: preserved outlines, no nuclei. Type?',opts:['Liquefactive','Coagulative','Caseous','Fat necrosis'],ans:1,exp:'Coagulative necrosis — classic for MI.'},{q:'Which cell arrives FIRST at acute bacterial infection?',opts:['Macrophage','Lymphocyte','Neutrophil','Eosinophil'],ans:2,exp:'Neutrophils arrive first — hallmark of acute inflammation.'},{q:'Drug half-life=4h. Time to steady state?',opts:['4h','8h','16-20h','24h'],ans:2,exp:'Steady state = 4-5 half-lives = 16-20h.'}];
-function renderMCQ(){document.getElementById('mcqArea').innerHTML=mcqs.map((q,qi)=>`<div class="mcq-card"><div class="mcq-q">${qi+1}. ${q.q}</div>${q.opts.map((o,oi)=>`<div class="mcq-opt" id="o-${qi}-${oi}" onclick="answerMCQ(${qi},${oi})"><div class="opt-letter">${['A','B','C','D'][oi]}</div>${o}</div>`).join('')}<div class="mcq-explain" id="exp-${qi}">✅ ${q.exp}</div></div>`).join('')}
-function answerMCQ(qi,oi){const q=mcqs[qi];for(let i=0;i<4;i++){const el=document.getElementById(`o-${qi}-${i}`);if(el){if(i===q.ans)el.classList.add('correct');else if(i===oi)el.classList.add('wrong')}}document.getElementById(`exp-${qi}`).style.display='block'}
+function startTimer(){if(timerRunning)return;timerRunning=true;timerInt=setInterval(()=>{if(timerVal<=0){clearInterval(timerInt);timerRunning=false;document.getElementById('timerLbl').textContent='✅ انتهت — خذ راحة!';return;}timerVal--;const m=Math.floor(timerVal/60),s=timerVal%60;document.getElementById('timerDisp').textContent=`${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;},1000);}
+function pauseTimer(){clearInterval(timerInt);timerRunning=false;}
+function resetTimer(){clearInterval(timerInt);timerRunning=false;timerVal=1500;document.getElementById('timerDisp').textContent='25:00';}
+function pickMode(el,secs,lbl){document.querySelectorAll('.mode-card').forEach(c=>c.classList.remove('sel'));el.classList.add('sel');clearInterval(timerInt);timerRunning=false;timerVal=secs;document.getElementById('timerDisp').textContent=`${String(Math.floor(secs/60)).padStart(2,'0')}:00`;document.getElementById('timerLbl').textContent=lbl;}
+
 let trMode='ar-en';
-function setTrMode(m,el){trMode=m;document.querySelectorAll('.tr-tab').forEach(t=>t.classList.remove('active'));el.classList.add('active')}
-function doTranslate(){const txt=document.getElementById('trInput').value.trim();if(!txt)return;alert('أرسل لـ Claude:\n\n'+({'ar-en':`ترجم للإنجليزي: "${txt}"`,'en-ar':`ترجم للعربي: "${txt}"`,'explain':`اشرح المصطلح: "${txt}"`})[trMode])}
+function setTrMode(m,el){trMode=m;document.querySelectorAll('.tr-tab').forEach(t=>t.classList.remove('active'));el.classList.add('active');}
+function doTranslate(){const txt=document.getElementById('trInput').value.trim();if(!txt)return;alert('أرسل لـ Claude:\n\n'+({'ar-en':`ترجم للإنجليزي: "${txt}"`,'en-ar':`ترجم للعربي: "${txt}"`,'explain':`اشرح المصطلح: "${txt}"`})[trMode]);}
+
 const yearData={3:[{s:'current',l:'الآن',t:'السنة الثالثة',p:'Pathology | Anatomy | Physiology | Pharmacology'},{s:'future',l:'الفصل 2',t:'Microbiology + Immunology',p:'Micro | Immuno | Biochemistry'}],4:[{s:'future',l:'Year 4',t:'Clinical Sciences',p:'Internal Medicine | Surgery | OB/GYN'},{s:'future',l:'Rotations',t:'Clinical Rotations',p:'دوريات سريرية'}],5:[{s:'future',l:'Year 5',t:'Senior Clerkships',p:'Emergency | Pediatrics | Psychiatry'},{s:'future',l:'SMLE Prep',t:'تحضير SMLE',p:'Qbank + Mock Exams'}],6:[{s:'future',l:'Intern',t:'سنة الامتياز',p:'6 أشهر + التخصص'},{s:'future',l:'SMLE',t:'امتحان SMLE',p:'Saudi Medical Licensing Exam'}]};
-function showYear(y,el){document.querySelectorAll('.ytab').forEach(t=>t.classList.remove('active'));el.classList.add('active');renderYear(y)}
-function renderYear(y){document.getElementById('yearContent').innerHTML=yearData[y].map(it=>`<div class="road-item"><div class="road-dot rd-${it.s}">${it.l}</div><div class="road-info"><h4>${it.t}</h4><p>${it.p}</p></div></div>`).join('')}
-updateAllUI();renderSubj('path');renderMCQ();renderYear(3);
+function showYear(y,el){document.querySelectorAll('.ytab').forEach(t=>t.classList.remove('active'));el.classList.add('active');renderYear(y);}
+function renderYear(y){document.getElementById('yearContent').innerHTML=yearData[y].map(it=>`<div class="road-item"><div class="road-dot rd-${it.s}">${it.l}</div><div class="road-info"><h4>${it.t}</h4><p>${it.p}</p></div></div>`).join('');}
+
+function switchGame(id,btn){document.querySelectorAll('.gtab').forEach(t=>t.classList.remove('active'));btn.classList.add('active');['mcq','match','case'].forEach(g=>{const el=document.getElementById('g-'+g);if(el)el.style.display=g===id?'block':'none';});if(id==='match')initMatch();}
+
+const QS=[
+  {q:'مريض 60 سنة MI. الخزعة: بنية محفوظة بلا نوى. نوع النخر؟',opts:['Liquefactive','Coagulative','Caseous','Fat necrosis'],ans:1,exp:'Coagulative necrosis — الأكثر شيوعاً في نقص التروية القلبية.'},
+  {q:'أول خلية تصل لموقع الالتهاب الحاد البكتيري؟',opts:['Macrophage','Lymphocyte','Neutrophil','Eosinophil'],ans:2,exp:'Neutrophils — تصل خلال دقائق. علامة الالتهاب الحاد.'},
+  {q:'دواء نصف عمره 4 ساعات. Steady State بعد كم؟',opts:['4h','8h','16-20h','24h'],ans:2,exp:'Steady state = 4-5 × نصف العمر = 16-20 ساعة.'},
+  {q:'Apoptosis يختلف عن Necrosis في؟',opts:['يسبب التهاب','لا يسبب التهاب','يحدث بنقص O2 فقط','يحتاج ATP فقط'],ans:1,exp:'Apoptosis موت منظم بلا التهاب — بعكس Necrosis.'},
+  {q:'Liquefactive necrosis يحدث في الدماغ لأن؟',opts:['يحتوي على كالسيوم','غني بالدهون والإنزيمات','يحتوي على حديد','فقير بالأوكسجين'],ans:1,exp:'الدماغ غني بالدهون والإنزيمات التي تذيب النسيج.'},
+  {q:'Granuloma يتكون ضد؟',opts:['فيروسات حادة','مواد يعجز الجسم عن هضمها','أدوية مباشرة','جراثيم سريعة'],ans:1,exp:'Granuloma ضد مواد مزمنة لا تُهضم كـ TB و Sarcoidosis.'},
+  {q:'First-pass effect يحدث في؟',opts:['الكلى','الرئة','الكبد','الأمعاء الدقيقة'],ans:2,exp:'الكبد — يقلل bioavailability الأدوية الفموية.'},
+  {q:'Competitive Antagonist يمكن التغلب عليه بـ؟',opts:['تغيير الدواء','زيادة جرعة الـ agonist','إيقاف الدواء','تقليل الجرعة'],ans:1,exp:'Competitive antagonist يمكن التغلب عليه بزيادة جرعة الـ agonist.'},
+  {q:'Caseous necrosis مميزة لـ؟',opts:['MI','Stroke','TB','Pancreatitis'],ans:2,exp:'Caseous necrosis — تشبه الجبن — مميزة جداً للـ Tuberculosis.'},
+  {q:'Volume of Distribution (Vd) الكبير يعني؟',opts:['الدواء في البلازما فقط','الدواء يتوزع في الأنسجة','إفراز سريع','تأثير أول مرور كبير'],ans:1,exp:'Vd كبير = الدواء تركّز في الأنسجة بعيداً عن البلازما.'}
+];
+let mSt={idx:0,pts:0,combo:1,consec:0,timer:null,timeLeft:30,ll:{f:false,t:false,s:false},answered:false,correctCount:0};
+
+function startMCQ(){
+  document.getElementById('mcq-home').classList.add('hidden');
+  document.getElementById('mcq-play').classList.remove('hidden');
+  mSt={idx:0,pts:0,combo:1,consec:0,timer:null,timeLeft:30,ll:{f:false,t:false,s:false},answered:false,correctCount:0};
+  ['ll-50','ll-t','ll-s'].forEach(id=>document.getElementById(id).classList.remove('used'));
+  showQ();
+}
+function showQ(){
+  const q=QS[mSt.idx];mSt.answered=false;mSt.timeLeft=30;
+  document.getElementById('mcq-ctr').textContent=(mSt.idx+1)+'/'+QS.length;
+  document.getElementById('mcq-pts').textContent=mSt.pts;
+  document.getElementById('mcq-q').textContent=q.q;
+  document.getElementById('mcq-exp').style.display='none';
+  document.getElementById('mcq-nxt').style.display='none';
+  document.getElementById('mcq-opts').innerHTML=q.opts.map((o,i)=>`<button class="opt-btn" id="o${i}" onclick="answerMCQ(${i})"><div class="opt-letter">${['A','B','C','D'][i]}</div>${o}</button>`).join('');
+  updateCombo();clearInterval(mSt.timer);
+  mSt.timer=setInterval(()=>{
+    mSt.timeLeft--;
+    document.getElementById('mcq-time').textContent=mSt.timeLeft+'s';
+    document.getElementById('timer-bar').style.width=Math.round(mSt.timeLeft/30*100)+'%';
+    document.getElementById('timer-bar').style.background=mSt.timeLeft<=10?'#e74c3c':mSt.timeLeft<=20?'#d4a017':'#2e86c1';
+    if(mSt.timeLeft<=0){clearInterval(mSt.timer);timeoutQ();}
+  },1000);
+}
+function answerMCQ(i){
+  if(mSt.answered)return;mSt.answered=true;clearInterval(mSt.timer);
+  const q=QS[mSt.idx],correct=i===q.ans;
+  document.querySelectorAll('.opt-btn').forEach((b,idx)=>{if(idx===q.ans)b.classList.add('correct');else if(idx===i&&!correct)b.classList.add('wrong');b.onclick=null;});
+  if(correct){mSt.consec++;mSt.combo=mSt.consec>=6?4:mSt.consec>=4?3:mSt.consec>=2?2:1;const earned=10*mSt.combo+(mSt.timeLeft>20?5:0);mSt.pts+=earned;mSt.correctCount++;showToast('+'+(10*mSt.combo)+(mSt.combo>1?' x'+mSt.combo:''),'info');addXP(earned);}
+  else{mSt.consec=0;mSt.combo=1;showToast('خطأ ❌','');}
+  document.getElementById('mcq-exp').textContent=(correct?'✅ ':'❌ ')+q.exp;
+  document.getElementById('mcq-exp').style.display='block';
+  document.getElementById('mcq-pts').textContent=mSt.pts;
+  document.getElementById('mcq-nxt').style.display='block';
+  document.getElementById('mcq-nxt').textContent=mSt.idx<QS.length-1?'التالي ←':'النتيجة 🏆';
+  updateCombo();
+}
+function timeoutQ(){if(mSt.answered)return;mSt.answered=true;const q=QS[mSt.idx];document.querySelectorAll('.opt-btn').forEach((b,i)=>{if(i===q.ans)b.classList.add('correct');b.onclick=null;});mSt.consec=0;mSt.combo=1;document.getElementById('mcq-exp').textContent='⏱ انتهى الوقت! '+q.exp;document.getElementById('mcq-exp').style.display='block';document.getElementById('mcq-nxt').style.display='block';document.getElementById('mcq-nxt').textContent=mSt.idx<QS.length-1?'التالي ←':'النتيجة 🏆';updateCombo();showToast('انتهى الوقت!','');}
+function nextMCQ(){mSt.idx++;if(mSt.idx>=QS.length){showMCQResult();return;}showQ();}
+function use5050(){if(mSt.ll.f||mSt.answered)return;mSt.ll.f=true;document.getElementById('ll-50').classList.add('used');const q=QS[mSt.idx];let r=0;document.querySelectorAll('.opt-btn').forEach((b,i)=>{if(i!==q.ans&&r<2){b.style.opacity='0.2';b.onclick=null;r++;}});showToast('حُذف خياران','info');}
+function useTime(){if(mSt.ll.t||mSt.answered)return;mSt.ll.t=true;document.getElementById('ll-t').classList.add('used');mSt.timeLeft=Math.min(30,mSt.timeLeft+15);showToast('+15 ثانية','info');}
+function useSkip(){if(mSt.ll.s||mSt.answered)return;mSt.ll.s=true;document.getElementById('ll-s').classList.add('used');clearInterval(mSt.timer);mSt.answered=true;mSt.consec=0;mSt.combo=1;document.querySelectorAll('.opt-btn').forEach(b=>b.onclick=null);document.getElementById('mcq-nxt').style.display='block';document.getElementById('mcq-nxt').textContent=mSt.idx<QS.length-1?'التالي (تخطي) ←':'النتيجة 🏆';showToast('تم التخطي','info');}
+function updateCombo(){const b=document.getElementById('combo-badge');if(!b)return;if(mSt.combo>=4){b.textContent='x4 🔥🔥';b.className='combo-badge fire';}else if(mSt.combo>=3){b.textContent='x3 🔥';b.className='combo-badge fire';}else if(mSt.combo>=2){b.textContent='x2 ⚡';b.className='combo-badge hot';}else{b.textContent='x1';b.className='combo-badge';}}
+function showMCQResult(){clearInterval(mSt.timer);document.getElementById('mcq-play').classList.add('hidden');document.getElementById('mcq-result').classList.remove('hidden');const pct=Math.round(mSt.correctCount/QS.length*100);document.getElementById('mcq-em').textContent=pct>=80?'🏆':pct>=60?'💪':pct>=40?'📚':'💡';document.getElementById('mcq-rs').textContent=mSt.pts+' نقطة';document.getElementById('mcq-rl').textContent=pct>=80?'طبيب ممتاز!':pct>=60?'جيد — واصل':pct>=40?'راجع المادة':'من البداية 💪';addXP(Math.round(mSt.pts/5));}
+function resetMCQ(){document.getElementById('mcq-result').classList.add('hidden');document.getElementById('mcq-home').classList.remove('hidden');}
+
+const MP=[{t:'Apoptosis',d:'موت خلوي مبرمج بلا التهاب'},{t:'Necrosis',d:'موت خلوي غير منظم مع التهاب'},{t:'Ischemia',d:'نقص تدفق الدم للنسيج'},{t:'Granuloma',d:'تجمع Macrophages حول مواد لا تُهضم'},{t:'Metastasis',d:'انتشار الورم لأعضاء أخرى'},{t:'Bioavailability',d:'نسبة الدواء الذي يصل للدورة الدموية'}];
+let matchSt={sel:null,matched:[],pts:0,timer:null,secs:60};
+function initMatch(){
+  matchSt={sel:null,matched:[],pts:0,timer:null,secs:60};
+  ['match-pts','match-prog'].forEach(id=>{const el=document.getElementById(id);if(el)el.textContent=id==='match-pts'?'0':'0/6';});
+  const fb=document.getElementById('match-fb');if(fb)fb.textContent='اضغط مصطلحاً ثم تعريفه';
+  const ag=document.getElementById('match-again');if(ag)ag.style.display='none';
+  const ms=document.getElementById('match-secs');if(ms)ms.textContent='60';
+  const tb=document.getElementById('match-tbar');if(tb)tb.style.width='100%';
+  const st=[...MP].sort(()=>Math.random()-0.5),df=[...MP].sort(()=>Math.random()-0.5);
+  const terms=document.getElementById('match-terms'),defs=document.getElementById('match-defs');
+  if(terms)terms.innerHTML=st.map(p=>`<button class="mbtn" data-k="${p.t}" data-type="t" onclick="selMatch(this,'t','${p.t}')">${p.t}</button>`).join('');
+  if(defs)defs.innerHTML=df.map(p=>`<button class="mbtn" data-k="${p.t}" data-type="d" onclick="selMatch(this,'d','${p.t}')">${p.d}</button>`).join('');
+  clearInterval(matchSt.timer);
+  matchSt.timer=setInterval(()=>{matchSt.secs--;const ms2=document.getElementById('match-secs');if(ms2)ms2.textContent=matchSt.secs;const tb2=document.getElementById('match-tbar');if(tb2)tb2.style.width=Math.round(matchSt.secs/60*100)+'%';if(matchSt.secs<=0){clearInterval(matchSt.timer);showToast('انتهى الوقت — '+matchSt.matched.length+'/6','');const ag2=document.getElementById('match-again');if(ag2)ag2.style.display='block';}},1000);
+}
+function selMatch(btn,type,key){
+  if(btn.classList.contains('matched'))return;
+  if(matchSt.sel&&matchSt.sel.type===type){document.querySelectorAll('.mbtn.sel').forEach(b=>b.classList.remove('sel'));matchSt.sel=null;}
+  if(!matchSt.sel){btn.classList.add('sel');matchSt.sel={type,key,btn};return;}
+  if(matchSt.sel.type===type){btn.classList.add('sel');matchSt.sel={type,key,btn};return;}
+  const prev=matchSt.sel,isMatch=prev.key===key;
+  if(isMatch){[prev.btn,btn].forEach(b=>{b.classList.remove('sel');b.classList.add('matched');b.onclick=null;});matchSt.matched.push(key);matchSt.pts+=20;const mp=document.getElementById('match-pts');if(mp)mp.textContent=matchSt.pts;const prog=document.getElementById('match-prog');if(prog)prog.textContent=matchSt.matched.length+'/6';const fb=document.getElementById('match-fb');if(fb)fb.textContent='✅ صحيح!';addXP(15);if(matchSt.matched.length===6){clearInterval(matchSt.timer);addXP(matchSt.secs*2);showToast('🏆 مثالي! +'+matchSt.secs*2+' XP بونص','info');if(fb)fb.textContent='🏆 أكملت كل المطابقات!';const ag=document.getElementById('match-again');if(ag)ag.style.display='block';}}
+  else{[prev.btn,btn].forEach(b=>{b.classList.remove('sel');b.classList.add('wf');});matchSt.pts=Math.max(0,matchSt.pts-5);const mp=document.getElementById('match-pts');if(mp)mp.textContent=matchSt.pts;const fb=document.getElementById('match-fb');if(fb)fb.textContent='❌ خطأ — حاول مجدداً';showToast('خطأ -5 نقطة','');setTimeout(()=>[prev.btn,btn].forEach(b=>b.classList.remove('wf')),700);}
+  matchSt.sel=null;
+}
+
+const CASES=[
+  {txt:'رجل 55 سنة، ألم صدري حاد يمتد للذراع اليسرى منذ ساعتين. سكري وارتفاع ضغط.',labs:'ECG: ST elevation في II,III,aVF\nTroponin: مرتفع جداً',opts:['Pulmonary Embolism','Inferior MI','Aortic Dissection','Pericarditis'],ans:1,exp:'ST elevation في II,III,aVF + Troponin = Inferior MI من RCA.'},
+  {txt:'امرأة 30 سنة، خفقان وتعرق وفقدان وزن مع زيادة شهية. عيون بارزة.',labs:'TSH: منخفض جداً\nFree T4: مرتفع',opts:['Hypothyroidism','Type 1 DM','Graves Disease','Cushing'],ans:2,exp:'Exophthalmos + فرط نشاط + TSH منخفض = Graves Disease.'},
+  {txt:'طفل 8 سنوات، ألم حلق وحمى وبقع بيضاء على اللوزتين. لم يكمل العلاج.',labs:'Rapid Strep: إيجابي\nASO Titer: مرتفع',opts:['Viral Pharyngitis','Strep مع خطر Rheumatic Fever','Strep معالج','Mono'],ans:1,exp:'Strep غير المعالج يسبب Rheumatic Fever التي تضر القلب.'},
+  {txt:'رجل 45 سنة مدخن، سعال 3 أشهر مع نفث دم وفقدان 8 كيلو.',labs:'CXR: كتلة الرئة العلوية\nSputum: خلايا غير طبيعية',opts:['Pneumonia','TB رئوي','Lung Cancer','Lung Abscess'],ans:2,exp:'كتلة + نفث دم + فقدان وزن + تدخين = Lung Cancer حتى يثبت العكس.'},
+  {txt:'امرأة 25 سنة، طفح وجه بشكل فراشة بعد الشمس مع ألم مفاصل.',labs:'ANA: إيجابي\nAnti-dsDNA: إيجابي\nC3/C4: منخفض',opts:['Rheumatoid Arthritis','Dermatomyositis','SLE','Scleroderma'],ans:2,exp:'Malar rash + ANA + Anti-dsDNA = SLE.'}
+];
+let cSt={idx:0,pts:0,correct:0};
+function initCase(){cSt={idx:0,pts:0,correct:0};const cr=document.getElementById('case-result');if(cr)cr.classList.add('hidden');const cp=document.getElementById('case-play');if(cp)cp.classList.remove('hidden');showCase();}
+function showCase(){const c=CASES[cSt.idx];const cc=document.getElementById('case-ctr');if(cc)cc.textContent='حالة '+(cSt.idx+1)+'/'+CASES.length;const cp2=document.getElementById('case-pts');if(cp2)cp2.textContent=cSt.pts;const ct=document.getElementById('case-txt');if(ct)ct.textContent=c.txt;const cl=document.getElementById('case-labs');if(cl)cl.textContent=c.labs;const ce=document.getElementById('case-exp');if(ce)ce.style.display='none';const cn=document.getElementById('case-nxt');if(cn)cn.style.display='none';const co=document.getElementById('case-opts');if(co)co.innerHTML=c.opts.map((o,i)=>`<button class="diag-btn" onclick="answerCase(${i})">${o}</button>`).join('');}
+function answerCase(i){const c=CASES[cSt.idx],correct=i===c.ans;document.querySelectorAll('.diag-btn').forEach((b,idx)=>{if(idx===c.ans)b.classList.add('correct');else if(idx===i&&!correct)b.classList.add('wrong');b.onclick=null;});if(correct){cSt.pts+=20;cSt.correct++;addXP(25);showToast('تشخيص صحيح! +25 XP','info');}else{showToast('خطأ ❌','');}const ce=document.getElementById('case-exp');if(ce){ce.textContent=(correct?'✅ ':'❌ ')+c.exp;ce.style.display='block';}const cp=document.getElementById('case-pts');if(cp)cp.textContent=cSt.pts;const cn=document.getElementById('case-nxt');if(cn){cn.style.display='block';cn.textContent=cSt.idx<CASES.length-1?'الحالة التالية ←':'النتيجة 🩺';}}
+function nextCase(){cSt.idx++;if(cSt.idx>=CASES.length){showCaseResult();return;}showCase();}
+function showCaseResult(){const cp=document.getElementById('case-play');if(cp)cp.classList.add('hidden');const cr=document.getElementById('case-result');if(cr)cr.classList.remove('hidden');const pct=Math.round(cSt.correct/CASES.length*100);const em=document.getElementById('case-em');if(em)em.textContent=pct>=80?'🏥':pct>=60?'🩺':'📚';const rs=document.getElementById('case-rs');if(rs)rs.textContent=cSt.correct+'/'+CASES.length+' تشخيص صحيح';const rl=document.getElementById('case-rl');if(rl)rl.textContent=pct>=80?'مستوى استشاري!':pct>=60?'جيد — واصل':'راجع الحالات السريرية';addXP(pct);}
+function resetCase(){initCase();}
+
+updateAllUI();renderSubj('path');renderYear(3);updateXPBar();
 </script>
 </body>
 </html>
